@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="HelpDesk.Business/HelpDesk.Business.csproj" />
+  <Project Path="HelpDesk.DataAccess/HelpDesk.DataAccess.csproj" />
+  <Project Path="HelpDesk.Entities/HelpDesk.Entities.csproj" />
+  <Project Path="HelpDesk.WebAPI/HelpDesk.WebAPI.csproj" />
+  <Project Path="HelpDesk.WebUI/HelpDesk.WebUI.csproj" />
+</Solution>
