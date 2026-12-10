@@ -13,4 +13,5 @@ public class AppUser : IdentityUser
     public ICollection<Ticket> AssignedTickets { get; set; } = new List<Ticket>();
     public ICollection<TicketComment> Comments { get; set; } = new List<TicketComment>();
     public ICollection<TicketHistory> TicketHistories { get; set; } = new List<TicketHistory>();
+
 }

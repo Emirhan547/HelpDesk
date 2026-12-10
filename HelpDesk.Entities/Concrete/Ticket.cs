@@ -13,10 +13,8 @@ public class Ticket
     public DateTime? UpdatedAt { get; set; }
     public DateTime? ClosedAt { get; set; }
     public bool IsDeleted { get; set; } = false;
-
     public int CategoryId { get; set; }
     public Category Category { get; set; } = null!;
-
     public string CreatedByUserId { get; set; } = string.Empty;
     public AppUser CreatedByUser { get; set; } = null!;
 
