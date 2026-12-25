@@ -1,15 +1,13 @@
-﻿using HelpDesk.Entities.Concrete;
+﻿using HelpDesk.Business.Base;
+using HelpDesk.Entities.Concrete;
 
 
 namespace HelpDesk.Business.Dtos.CategoryDtos;
 
-public class ResultCategoryDto
+public class ResultCategoryDto: BaseDto
 {
-    public int Id { get; set; }
-    public string Name { get; set; } = string.Empty;
+    public string? Name { get; set; }
     public string? Description { get; set; }
-    public bool IsActive { get; set; } = true;
-    public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
 
     public ICollection<Ticket> Tickets { get; set; } = new List<Ticket>();
 }
