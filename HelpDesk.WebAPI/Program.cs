@@ -16,12 +16,13 @@ builder.Services.AddDataAccessServiceExt(builder.Configuration);
 builder.Services.AddIdentityCore<AppUser>()
     .AddRoles<IdentityRole>()
     .AddEntityFrameworkStores<AppDbContext>();
-
+builder.Services.AddOpenApi();
 var app = builder.Build();
 
 
 if (app.Environment.IsDevelopment())
 {
+    app.MapOpenApi();
     app.MapScalarApiReference();
 }
 // Configure the HTTP request pipeline.
